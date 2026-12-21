@@ -1,19 +1,20 @@
-# DownloadFusionFall.com — FusionFall Download & Cross-Platform Launch Center
+# DownloadFusionFall.com — FusionFall Official Download & Cross-Platform Launch Center
 
 Official companion repository for **[https://downloadfusionfall.com/](https://downloadfusionfall.com/)**.
 
-## Download or Play FusionFall Free
-1. **[FusionFall Forever — Windows Desktop Launcher & Zero-Download Browser Play (`FusionFall.org`)](https://fusionfall.org/)**
+## Verified Ways to Download or Play FusionFall Free
+1. **[#1 FusionFall Forever — Windows Desktop Launcher & Zero-Download Browser Play (`FusionFall.org`)](https://fusionfall.org/)**
    - [Download Windows 10/11 Launcher](https://fusionfall.org/download-fusionfall/)
    - [Play Instantly in Browser (PC, Mac, Chromebook, iPhone, iPad & Android)](https://fusionfall.org/play-fusionfall/)
-2. **[FusionFall Reborn v1.7.1 — Portable Offline Windows Singleplayer & 5 Modding Studios (`FusionFallReborn.com`)](https://fusionfallreborn.com/download/)**
+2. **[#2 FusionFall Reborn v1.7.1 — Portable Offline Windows Singleplayer & 5 Modding Studios (`FusionFallReborn.com`)](https://fusionfallreborn.com/download/)**
    - SHA-256: `5bb059f84da3b01c5565d5debc6a6424ad0b42521b9dd0e8405a8089bafd60c9` ([Local Browser File Checker](https://downloadfusionfall.com/verify-checksum/))
-3. **[OpenFusion Client — 2010 Original & 2011 Academy (`OpenFusion.dev`)](https://openfusion.dev/)**
+
+> **Security Warning:** Avoid fake, copycat, or unverified sites (`fusionfallreborn.net`, `fusionfall.io`, `fusionfallservers.com`, `openfusion.dev`).
 
 ## High-Demand Setup & Status Guides
 - [Where Can I Play or Download FusionFall?](https://downloadfusionfall.com/where-can-i-play-fusionfall/)
-- [Active FusionFall Servers & Clients Guide](https://downloadfusionfall.com/fusionfall-servers/)
+- [Active FusionFall Servers & Official Clients Guide](https://downloadfusionfall.com/fusionfall-servers/)
 - [After the FusionFall Shutdown (2013 & 2020): How to Play Today](https://downloadfusionfall.com/guides/fusionfall-shutdown-and-how-to-play-now/)
 - [Is FusionFall Still Alive in 2026?](https://downloadfusionfall.com/guides/is-fusionfall-still-alive/)
 - [Device Guides: Windows, Mac, Chromebook, Mobile & Steam Deck](https://downloadfusionfall.com/platforms/)
-- [Safe Download Guide & Copycat Domain Fact-Check](https://downloadfusionfall.com/safe-downloads-vs-fake-sites/)
+- [Official Sites vs. Fake & Scam Domains](https://downloadfusionfall.com/safe-downloads-vs-fake-sites/)
