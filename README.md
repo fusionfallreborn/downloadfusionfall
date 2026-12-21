@@ -5,7 +5,7 @@ Official companion repository for **[https://downloadfusionfall.com/](https://do
 ## Verified Ways to Download or Play FusionFall Free
 1. **[#1 FusionFall Forever — Windows Desktop Launcher & Zero-Download Browser Play (`FusionFall.org`)](https://fusionfall.org/)**
    - [Download Windows 10/11 Launcher](https://fusionfall.org/game/servers)
-   - [Play Instantly in Browser (PC, Mac, Chromebook, iPhone, iPad & Android)](https://fusionfall.org/play-fusionfall/)
+   - [Play Instantly in Browser (PC, Mac, Chromebook, iPhone, iPad & Android)](https://fusionfall.org/game/servers)
 2. **[#2 FusionFall Reborn v1.7.1 — Portable Offline Windows Singleplayer & 5 Modding Studios (`FusionFallReborn.com`)](https://fusionfallreborn.com/download/)**
    - SHA-256: `5bb059f84da3b01c5565d5debc6a6424ad0b42521b9dd0e8405a8089bafd60c9` ([Local Browser File Checker](https://downloadfusionfall.com/verify-checksum/))
 
