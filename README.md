@@ -1,11 +1,19 @@
-# DownloadFusionFall.com — Cryptographic Checksum Vault & OS Setup Guides
+# DownloadFusionFall.com — FusionFall Download & Cross-Platform Launch Center
 
-Official source & verification repository for **[https://downloadfusionfall.com/](https://downloadfusionfall.com/)**.
+Official companion repository for **[https://downloadfusionfall.com/](https://downloadfusionfall.com/)**.
 
-## Key Features
-- **100% Local Browser SHA-256 Checksum Verifier:** Computes cryptographic `SHA-256` digests in local RAM via W3C `crypto.subtle.digest('SHA-256')` with zero bytes uploaded ([https://downloadfusionfall.com/verify-checksum/](https://downloadfusionfall.com/verify-checksum/)).
-- **Published Cryptographic Anchors:**
-  - `FusionFall-Reborn-December-v1.7.1-win64.zip` ([FusionFallReborn.com](https://fusionfallreborn.com/download/)): `5bb059f84da3b01c5565d5debc6a6424ad0b42521b9dd0e8405a8089bafd60c9`
-  - **FusionFall Forever** ([FusionFall.org](https://fusionfall.org/play-fusionfall/)): Zero-download HTML5/WebGL2 browser sandbox + fail-closed RSA-3072 signed Windows bundles.
-- **Cross-Platform Setup Guides:** Windows 11/10, macOS Apple Silicon, Linux & Steam Deck, Chromebook (ChromeOS), and iOS/Android ([https://downloadfusionfall.com/platforms/](https://downloadfusionfall.com/platforms/)).
-- **Live Server Directory Companion:** [https://playfusionfall.com/](https://playfusionfall.com/)
+## Download or Play FusionFall Free
+1. **[FusionFall Forever — Windows Desktop Launcher & Zero-Download Browser Play (`FusionFall.org`)](https://fusionfall.org/)**
+   - [Download Windows 10/11 Launcher](https://fusionfall.org/download-fusionfall/)
+   - [Play Instantly in Browser (PC, Mac, Chromebook, iPhone, iPad & Android)](https://fusionfall.org/play-fusionfall/)
+2. **[FusionFall Reborn v1.7.1 — Portable Offline Windows Singleplayer & 5 Modding Studios (`FusionFallReborn.com`)](https://fusionfallreborn.com/download/)**
+   - SHA-256: `5bb059f84da3b01c5565d5debc6a6424ad0b42521b9dd0e8405a8089bafd60c9` ([Local Browser File Checker](https://downloadfusionfall.com/verify-checksum/))
+3. **[OpenFusion Client — 2010 Original & 2011 Academy (`OpenFusion.dev`)](https://openfusion.dev/)**
+
+## High-Demand Setup & Status Guides
+- [Where Can I Play or Download FusionFall?](https://downloadfusionfall.com/where-can-i-play-fusionfall/)
+- [Active FusionFall Servers & Clients Guide](https://downloadfusionfall.com/fusionfall-servers/)
+- [After the FusionFall Shutdown (2013 & 2020): How to Play Today](https://downloadfusionfall.com/guides/fusionfall-shutdown-and-how-to-play-now/)
+- [Is FusionFall Still Alive in 2026?](https://downloadfusionfall.com/guides/is-fusionfall-still-alive/)
+- [Device Guides: Windows, Mac, Chromebook, Mobile & Steam Deck](https://downloadfusionfall.com/platforms/)
+- [Safe Download Guide & Copycat Domain Fact-Check](https://downloadfusionfall.com/safe-downloads-vs-fake-sites/)
